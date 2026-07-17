@@ -1,0 +1,108 @@
+# =========================
+# CORE LLM + LANGCHAIN
+# =========================
+langchain
+langchain-core
+langchain-community
+langchain-text-splitters
+
+# =========================
+# MISTRAL AI
+# =========================
+langchain-mistralai
+mistralai
+
+# =========================
+# VECTOR DATABASES
+# =========================
+chromadb
+faiss-cpu
+
+# =========================
+# EMBEDDING MODELS
+# =========================
+sentence-transformers
+transformers
+torch
+
+# =========================
+# DOCUMENT LOADERS
+# =========================
+pypdf
+pdfplumber
+pymupdf
+python-docx
+docx2txt
+unstructured
+markdown
+beautifulsoup4
+lxml
+
+# =========================
+# TEXT PROCESSING
+# =========================
+tiktoken
+nltk
+numpy
+pandas
+
+# =========================
+# API + ENVIRONMENT
+# =========================
+python-dotenv
+requests
+
+# =========================
+# STREAMLIT UI
+# =========================
+streamlit
+
+# =========================
+# FASTAPI (OPTIONAL BACKEND)
+# =========================
+fastapi
+uvicorn
+
+# =========================
+# TOKENIZATION + UTILITIES
+# =========================
+huggingface-hub
+accelerate
+safetensors
+
+# =========================
+# RETRIEVAL + SEARCH
+# =========================
+rank-bm25
+
+# =========================
+# DATA VALIDATION
+# =========================
+pydantic
+
+# =========================
+# LOGGING / PROGRESS
+# =========================
+tqdm
+
+# =========================
+# OPTIONAL OCR SUPPORT
+# =========================
+pytesseract
+Pillow
+
+# =========================
+# OPTIONAL WEB SCRAPING
+# =========================
+selenium
+
+# =========================
+# OPTIONAL NOTEBOOK SUPPORT
+# =========================
+jupyter
+
+# =========================
+# OPTIONAL AUDIO / VIDEO DOCS
+# =========================
+openai-whisper
+ffmpeg-python
